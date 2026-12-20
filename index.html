@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><title>PortalTab · Twin courts</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: #112943;
+      color: #f5f5db;
+      font: 15px system-ui;
+      overflow: hidden;
+    }
+    canvas {
+      width: 100vw;
+      height: 100vh;
+      display: block;
+      touch-action: none;
+      cursor: crosshair;
+    }
+    header,
+    footer {
+      position: fixed;
+      left: 24px;
+      right: 24px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      pointer-events: none;
+    }
+    header {
+      top: 22px;
+    }
+    footer {
+      bottom: 24px;
+    }
+    strong {
+      font: bold 25px monospace;
+      letter-spacing: -1px;
+      margin-right: auto;
+    }
+    button {
+      background: #183858;
+      color: inherit;
+      border: 1px solid #7d9cbc;
+      border-radius: 30px;
+      font: inherit;
+      padding: 10px 16px;
+      pointer-events: auto;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #275079;
+    }
+    #status {
+      color: #81f7dd;
+      font-weight: bold;
+    }
+    #hint {
+      margin-right: auto;
+      max-width: 480px;
+    }
+    #stats {
+      position: fixed;
+      top: 94px;
+      left: 24px;
+      font: 13px monospace;
+      pointer-events: none;
+    }
+    #ball {
+      pointer-events: none;
+    }
+    #reset {
+      background: #ffbb56;
+      color: #101d30;
+      border: 0;
+    }
+  </style>
+  <canvas aria-label="Drag and release to launch the ball"></canvas>
+  <header>
+    <strong>◉ PortalTab</strong><span id="status"></span
+    ><button id="open">Open peer ↗</button>
+  </header>
+  <div id="stats"></div>
+  <footer>
+    <span id="hint"
+      >Drag anywhere to flick. Arrange two windows side by side.</span
+    ><button id="pair">Simulate adjacent tabs</button
+    ><button id="reset">Reset ball</button>
+  </footer>
+  <script src="app.js"></script>
+</html>
